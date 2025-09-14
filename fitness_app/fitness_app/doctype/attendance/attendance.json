@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "A.###",
+ "creation": "2025-09-12 21:05:05.600427",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "attendance_id",
+  "member_id",
+  "date",
+  "check_in",
+  "check_out",
+  "duration"
+ ],
+ "fields": [
+  {
+   "fieldname": "attendance_id",
+   "fieldtype": "Data",
+   "label": "attendance_id"
+  },
+  {
+   "fieldname": "member_id",
+   "fieldtype": "Link",
+   "label": "member_id",
+   "options": "Members"
+  },
+  {
+   "fieldname": "check_in",
+   "fieldtype": "Time",
+   "label": "check_in"
+  },
+  {
+   "fieldname": "check_out",
+   "fieldtype": "Time",
+   "label": "check_out"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "duration"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-13 23:58:00.165696",
+ "modified_by": "Administrator",
+ "module": "fitness app",
+ "name": "Attendance",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

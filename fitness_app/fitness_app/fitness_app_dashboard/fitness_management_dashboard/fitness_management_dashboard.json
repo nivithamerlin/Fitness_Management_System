@@ -1,0 +1,29 @@
+{
+ "cards": [],
+ "charts": [
+  {
+   "chart": "Total Active Members",
+   "width": "Full"
+  },
+  {
+   "chart": "Memberships expiring this month",
+   "width": "Full"
+  },
+  {
+   "chart": "Weekly Attendance Summary",
+   "width": "Full"
+  }
+ ],
+ "creation": "2025-09-13 17:36:40.700954",
+ "dashboard_name": "Fitness Management Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2025-09-13 17:36:40.700954",
+ "modified_by": "Administrator",
+ "module": "fitness app",
+ "name": "Fitness Management Dashboard",
+ "owner": "Administrator"
+}

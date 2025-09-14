@@ -1,0 +1,54 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [
+  {
+   "fieldname": "member_id",
+   "fieldtype": "Data",
+   "label": "member_id",
+   "width": 0
+  },
+  {
+   "fieldname": "join_date",
+   "fieldtype": "Date",
+   "label": "join_date",
+   "width": 0
+  },
+  {
+   "fieldname": "plan_name",
+   "fieldtype": "Select",
+   "label": "plan_name",
+   "width": 0
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "status",
+   "width": 0
+  }
+ ],
+ "creation": "2025-09-13 13:49:36.299803",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{}",
+ "letterhead": null,
+ "modified": "2025-09-13 14:01:34.776556",
+ "modified_by": "Administrator",
+ "module": "fitness app",
+ "name": "Membership Status Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Membership Plans",
+ "report_name": "Membership Status Report",
+ "report_type": "Report Builder",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

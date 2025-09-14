@@ -1,0 +1,105 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "PL.###",
+ "creation": "2025-09-12 21:00:45.014228",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_rqdy",
+  "amended_from",
+  "member_id",
+  "plan_name",
+  "plan_description",
+  "column_break_mlll",
+  "fees",
+  "join_date",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_rqdy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Membership Plans",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "plan_name",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "plan_name",
+   "options": "Basic\nPremium\nAnnual"
+  },
+  {
+   "fieldname": "plan_description",
+   "fieldtype": "Small Text",
+   "label": "plan_description"
+  },
+  {
+   "fieldname": "fees",
+   "fieldtype": "Int",
+   "label": "fees"
+  },
+  {
+   "fieldname": "join_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "join_date"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "status",
+   "options": "Active\nExpired\nPending"
+  },
+  {
+   "fieldname": "column_break_mlll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "member_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "member_id",
+   "options": "Members"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-13 13:50:22.919547",
+ "modified_by": "Administrator",
+ "module": "fitness app",
+ "name": "Membership Plans",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

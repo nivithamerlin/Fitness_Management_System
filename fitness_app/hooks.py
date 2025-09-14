@@ -241,4 +241,11 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
+scheduler_events = {
+    "daily": [
+        "fitness_app.fitness_app.membership_reminders.send_daily_renewal_reminders"
+    ],
+    "weekly": [
+        "fitness_app.fitness_app.membership_reminders.send_weekly_expired_summary"
+    ]
+}
